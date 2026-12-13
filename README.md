@@ -7,7 +7,7 @@
 
 - 🌱 Currently diving deeper into **Advanced Machine Learning**.
 - 🎯 Goal: Build impactful tech that blends **intelligence** and **creativity**
-- 📫 How to reach me **singhsrishti1934@gmail.com**
+- 📫 How to reach me **srishtiisingh19@gmail.com**
 
 - 🎲 Fun fact: I can switch from debugging code to binge-watching thrillers in seconds!
 
